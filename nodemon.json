@@ -1,0 +1,3 @@
+{
+  "ignore": ["*.rar", "*.zip", "node_modules"]
+}
